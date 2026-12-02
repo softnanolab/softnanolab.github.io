@@ -17,9 +17,29 @@ export interface LabUpdate {
 
 export const labUpdates: LabUpdate[] = [
   {
+    id: 'multivalent-forces-jcp-nov-2026',
+    date: '2026-12-02',
+    isNew: true,
+    renderContent: () => (
+      <>
+        New paper out in <em>The Journal of Chemical Physics</em>: &quot;Statistical mechanical
+        theory of the forces induced by multivalent nanoparticles and their biological
+        relevance&quot;, by M. Liu, Daniele Visco and{' '}
+        <Link to="/person/dr-stefano-angioletti-uberti" className="news-link">
+          Stefano
+        </Link>
+        . We develop a statistical mechanical theory of the forces generated when multivalent
+        nanoparticles bind to receptors, and discuss what they mean in a biological context.{' '}
+        <Link to="/publications" className="news-link">
+          See the publication
+        </Link>
+        .
+      </>
+    ),
+  },
+  {
     id: 'harsh-encode-fellowship-jul-2026',
     date: '2026-07-06',
-    isNew: true,
     renderContent: () => (
       <>
         Huge congratulations to{' '}
@@ -52,7 +72,6 @@ export const labUpdates: LabUpdate[] = [
   {
     id: 'isambard-ai-compute-jul-2026',
     date: '2026-07-02',
-    isNew: true,
     renderContent: () => (
       <>
         We&apos;ve been awarded 10,000 hours of compute on{' '}

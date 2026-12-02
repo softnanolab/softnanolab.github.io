@@ -19,6 +19,20 @@ export interface Publication {
 
 export const publications: Publication[] = [
   {
+    id: 11,
+    year: '2026',
+    title:
+      'Statistical mechanical theory of the forces induced by multivalent nanoparticles and their biological relevance',
+    journal: 'The Journal of Chemical Physics',
+    authors: [
+      { name: 'M. Liu', isTeamMember: false },
+      { name: 'Daniele Visco', isTeamMember: false },
+      { name: 'Dr. Stefano Angioletti-Uberti', isTeamMember: true },
+    ],
+    link: 'https://scholar.google.it/citations?view_op=view_citation&hl=en&user=l17sXL0AAAAJ&sortby=pubdate&citation_for_view=l17sXL0AAAAJ:2vr6o8x5NLkC',
+    date: '2026-11-21',
+  },
+  {
     id: 10,
     year: '2026',
     title: 'BAGEL-CAR: Reflections on the Bits to Binders Competition',
