@@ -58,8 +58,15 @@ export const team: TeamMember[] = [
     },
   },
   {
+    name: 'Alexa Garcia Rendon',
+    role: 'PhD Student',
+    bio: 'Alexa is interested in coarse-grained modelling of soft and biological matter and its experimental validation, with a focus on how nanoparticles and viruses interact with polymer brushes and cell surfaces.',
+    avatar: '👩‍🔬',
+    image: '/team/alexa-garcia-rendon.jpg',
+  },
+  {
     name: 'Toby Hallett',
-    role: 'Incoming PhD Student',
+    role: 'PhD Student',
     bio: 'Toby is interested in both computational and experimental protein engineering. Previously, he was an undergraduate student in the Department of Materials at Imperial College, receiving the Rolls Royce / Armourers and Brasiers award for his performance in his studies.',
     avatar: '🎓',
     image: '/team/toby-hallett.jpg',
@@ -69,15 +76,8 @@ export const team: TeamMember[] = [
     },
   },
   {
-    name: 'Alexa Garcia Rendon',
-    role: 'PhD Student',
-    bio: 'Alexa is interested in coarse-grained modelling of soft and biological matter and its experimental validation, with a focus on how nanoparticles and viruses interact with polymer brushes and cell surfaces.',
-    avatar: '👩‍🔬',
-    image: '/team/alexa-garcia-rendon.jpg',
-  },
-  {
     name: 'Guan Wang',
-    role: 'Team Member',
+    role: 'Visiting PhD Student',
     bio: 'Profile coming soon.',
     avatar: '🧑‍🔬',
   },
