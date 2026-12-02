@@ -143,7 +143,7 @@ const Home = () => {
         </Link>
       </motion.div>
 
-      <h2 className="section-title">Publications</h2>
+      <h2 className="section-title">Selected Publications</h2>
 
       <motion.div
         className="publications-list"
