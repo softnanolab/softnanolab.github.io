@@ -30,7 +30,7 @@ export const publications: Publication[] = [
       { name: 'Dr. Stefano Angioletti-Uberti', isTeamMember: true },
     ],
     link: 'https://doi.org/10.1063/5.0354028',
-    date: '2026-11-21',
+    date: '2026-11-16',
   },
   {
     id: 10,
@@ -68,7 +68,7 @@ export const publications: Publication[] = [
     year: '2026',
     title:
       'Validation and Analysis of 12,000 AI-driven CAR-T Designs in the Bits to Binders Competition',
-    journal: 'bioRxiv',
+    journal: 'Molecular Systems Biology',
     authors: [
       { name: 'Colin W. Kosonocky', isTeamMember: false },
       { name: 'Alex M. Abel', isTeamMember: false },
@@ -83,8 +83,8 @@ export const publications: Publication[] = [
       { name: 'Wesley A. Wierson', isTeamMember: false },
       { name: 'Edward M. Marcotte', isTeamMember: false },
     ],
-    link: 'https://www.biorxiv.org/content/10.64898/2026.03.03.709355v2',
-    date: '2026-03-03',
+    link: 'https://doi.org/10.1038/s44320-026-00246-1',
+    date: '2026-10-08',
   },
   {
     id: 3,
@@ -192,3 +192,16 @@ export const publications: Publication[] = [
     date: '2025-02-11',
   },
 ].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+
+// Featured publications: the Reflections paper first, then the latest publication,
+// then the other hand-picked papers (BAGEL, Mind the gap, enzyme miniaturization).
+const FEATURED_IDS = [10, 1, 3, 5];
+
+export const getFeaturedPublications = (): Publication[] => {
+  const [pinnedFirst, ...pinnedRest] = FEATURED_IDS.map((id) =>
+    publications.find((pub) => pub.id === id)
+  ).filter((pub): pub is Publication => Boolean(pub));
+  const latest = publications[0];
+  const ordered = [pinnedFirst, latest, ...pinnedRest];
+  return ordered.filter((pub, i) => pub && ordered.indexOf(pub) === i);
+};

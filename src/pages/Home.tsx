@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { useGitHubRepoStats } from '../data/hooks';
 import { getNameSlug } from '../data/team';
-import { publications } from '../data/publications';
+import { getFeaturedPublications } from '../data/publications';
 import { openSourceProjects } from '../data/opensource';
 import { labUpdates } from '../data/updates';
 import { useEffect, useState } from 'react';
@@ -143,7 +143,7 @@ const Home = () => {
         </Link>
       </motion.div>
 
-      <h2 className="section-title">Selected Publications</h2>
+      <h2 className="section-title">Featured Publications</h2>
 
       <motion.div
         className="publications-list"
@@ -151,7 +151,7 @@ const Home = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.2 }}
       >
-        {publications.slice(0, 2).map((pub, index) => (
+        {getFeaturedPublications().map((pub, index) => (
           <PublicationItem key={pub.id} pub={pub} index={index} />
         ))}
       </motion.div>
