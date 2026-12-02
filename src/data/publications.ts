@@ -25,11 +25,11 @@ export const publications: Publication[] = [
       'Statistical mechanical theory of the forces induced by multivalent nanoparticles and their biological relevance',
     journal: 'The Journal of Chemical Physics',
     authors: [
-      { name: 'M. Liu', isTeamMember: false },
+      { name: 'Meng Liu', isTeamMember: false },
       { name: 'Daniele Visco', isTeamMember: false },
       { name: 'Dr. Stefano Angioletti-Uberti', isTeamMember: true },
     ],
-    link: 'https://scholar.google.it/citations?view_op=view_citation&hl=en&user=l17sXL0AAAAJ&sortby=pubdate&citation_for_view=l17sXL0AAAAJ:2vr6o8x5NLkC',
+    link: 'https://doi.org/10.1063/5.0354028',
     date: '2026-11-21',
   },
   {
@@ -88,22 +88,22 @@ export const publications: Publication[] = [
   },
   {
     id: 3,
-    year: '2025',
-    title: 'Mind the Gap: An Embedding Guide to Safely Travel in Sequence Space',
-    journal: 'bioRxiv',
+    year: '2026',
+    title: 'Mind the gap: An embedding guide to safely travel in sequence space',
+    journal: 'PLOS Computational Biology',
     authors: [
       {
         name: 'Adam Wu',
         isTeamMember: false,
         externalLink: 'https://www.linkedin.com/in/akhwu/',
       },
+      { name: 'Jakub Lála', isTeamMember: true },
       { name: 'Quentin Trolliet', isTeamMember: true },
       { name: 'Abhinav Rajendran', isTeamMember: true },
-      { name: 'Jakub Lála', isTeamMember: true },
       { name: 'Dr. Stefano Angioletti-Uberti', isTeamMember: true },
     ],
-    link: 'https://www.biorxiv.org/content/10.1101/2025.06.19.660524v3',
-    date: '2025-06-19',
+    link: 'https://doi.org/10.1371/journal.pcbi.1014433',
+    date: '2026-07-09',
   },
   {
     id: 1,

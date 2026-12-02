@@ -24,7 +24,7 @@ export const labUpdates: LabUpdate[] = [
       <>
         New paper out in <em>The Journal of Chemical Physics</em>: &quot;Statistical mechanical
         theory of the forces induced by multivalent nanoparticles and their biological
-        relevance&quot;, by M. Liu, Daniele Visco and{' '}
+        relevance&quot;, by Meng Liu, Daniele Visco and{' '}
         <Link to="/person/dr-stefano-angioletti-uberti" className="news-link">
           Stefano
         </Link>
