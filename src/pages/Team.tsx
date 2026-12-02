@@ -129,15 +129,15 @@ const Team = () => {
 
         <div className="christmas-content">
           <h2 className="christmas-title">🎄 Christmas Dinner 🎄</h2>
-          <p className="christmas-date">16th December 2025</p>
+          <p className="christmas-date">December 2026</p>
           <div className="christmas-image-wrapper">
             <img
-              src="/media/christmas-dinner.jpg"
-              alt="Team Christmas Dinner"
+              src="/media/christmas-dinner-2026.jpg"
+              alt="Team Christmas Dinner 2026"
               className="christmas-dinner-image"
             />
           </div>
-          <p className="christmas-tagline">"Santa prefers native conformations"</p>
+          <p className="christmas-tagline">"New faces, same spirit!"</p>
         </div>
       </motion.section>
 

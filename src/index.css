@@ -1634,6 +1634,8 @@ footer {
 
 .christmas-dinner-image {
   max-width: 100%;
+  max-height: 80vh;
+  width: auto;
   height: auto;
   display: block;
   border: 2px solid var(--med-blue);
