@@ -70,7 +70,7 @@ export const team: TeamMember[] = [
   },
   {
     name: 'Alexa Garcia Rendon',
-    role: 'Team Member',
+    role: 'PhD Student',
     bio: 'Alexa is interested in coarse-grained modelling of soft and biological matter and its experimental validation, with a focus on how nanoparticles and viruses interact with polymer brushes and cell surfaces.',
     avatar: '👩‍🔬',
     image: '/team/alexa-garcia-rendon.jpg',
