@@ -67,7 +67,7 @@ export const team: TeamMember[] = [
   {
     name: 'Toby Hallett',
     role: 'PhD Student',
-    bio: 'Toby is interested in both computational and experimental protein engineering, and is working towards using them for programming super-selective CAR-T cells. Previously, he was an undergraduate student in the Department of Materials at Imperial College, receiving the Rolls Royce / Armourers and Brasiers award for his performance in his studies.',
+    bio: 'Toby is interested in both computational and experimental protein engineering, and is working towards using them for programming superselective CAR-T cells. Previously, he was an undergraduate student in the Department of Materials at Imperial College, receiving the Rolls Royce / Armourers and Brasiers award for his performance in his studies.',
     avatar: '🎓',
     image: '/team/toby-hallett.jpg',
     socialLinks: {
